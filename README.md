@@ -20,4 +20,3 @@ Designed and built an end-to-end governed extraction workflow that converts mess
 * `Governed_Meeting_Action_Tracker.ipynb` — Full interactive Google Colab pipeline.
 * `approved_action_items.csv` — Clean, human-approved action items ready for tracker import.
 * `governance_audit_log.csv` — Complete compliance audit trail comparing raw AI predictions against human decisions.
-* 
