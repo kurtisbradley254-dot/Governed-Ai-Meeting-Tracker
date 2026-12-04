@@ -1,0 +1,5 @@
+task_description,original_owner,final_owner,due_date,confidence_score,status
+Finish the API security audit,Marcus,Marcus,"Friday, Nov 14",0.95,APPROVE
+Update the vendor onboarding SOP before next week's review,UNASSIGNED,Sarah,TBD,0.4,APPROVE
+Send the vendor tax form to Legal,Elena,Elena,Wednesday,0.9,APPROVE
+Check if QA finished load testing,UNASSIGNED,UNASSIGNED ,TBD,0.3,REJECT
