@@ -1,7 +1,8 @@
 # Governed-Ai-Meeting-Tracker# Governed AI Meeting-to-Action Tracker
 **Role:** Project Manager & Workflow Architect | **Stack:** Python, Gemini API, Pydantic, Pandas, ipywidgets
 
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab](https://google.com)](https://colab.research.google.com/github/kurtisbradley254-dot/Governed-Ai-Meeting-Tracker/blob/main/Governed_Meeting_Action_Tracker.ipynb)
+)
 
 ## 1. Business Problem
 Unstructured meeting transcripts often lead to missed action items, ambiguous task ownership, and data privacy risks when raw notes containing sensitive employee or vendor information are pasted into external AI tools.
