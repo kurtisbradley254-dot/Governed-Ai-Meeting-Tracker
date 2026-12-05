@@ -1,4 +1,4 @@
-# Governed-Ai-Meeting-Tracker# Governed AI Meeting-to-Action Tracker
+# Governed AI Meeting-to-Action Tracker
 **Role:** Project Manager & Workflow Architect | **Stack:** Python, Gemini API, Pydantic, Pandas, ipywidgets
 
 [![Open In Colab](https://google.com)](https://colab.research.google.com/github/kurtisbradley254-dot/Governed-Ai-Meeting-Tracker/blob/main/Governed_Meeting_Action_Tracker.ipynb)
@@ -21,3 +21,8 @@ Designed and built an end-to-end governed extraction workflow that converts mess
 * `Governed_Meeting_Action_Tracker.ipynb` — Full interactive Google Colab pipeline.
 * `approved_action_items.csv` — Clean, human-approved action items ready for tracker import.
 * `governance_audit_log.csv` — Complete compliance audit trail comparing raw AI predictions against human decisions.
+## 4. Key Findings, Reasoning & Recommendations
+* **Finding 1 (Privacy Exposure):** Raw meeting transcripts contained unmasked employee emails, phone numbers, and a vendor SSN that would have leaked to an external LLM endpoint without pre-call sanitization.
+  * **Recommendation:** Enforce deterministic regex PII redaction prior to API inference across all automated meeting workflows.
+* **Finding 2 (Ambiguous Ownership & Speculative Tasks):** Two of four extracted tasks lacked clear owners (`"somebody"`, `"someone"`) and scored below the `0.80` confidence threshold (`0.40` and `0.30`).
+  * **Reasoning & Action:** Reassigned the compliance SOP update (`0.40` confidence) to **Sarah** to prevent regulatory deadline slippage, while rejecting the speculative QA load-testing check (`0.30` confidence) to keep unverified noise out of the active sprint tracker.
